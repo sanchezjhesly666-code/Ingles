@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pan con cafe</title>
+ <link rel="stylesheet" href="inglesia.css">
+<script type="module" src="ingle.js"></script>
+
+</head>
+<body>
+
+<img src="we.jpg" alt="" id="video-fondo">
+
+
+
+  <div id="start" class="card" style="text-align: center;">
+    <h1>Quiz de Inglés Dev</h1>
+    <p>Elige la palabra correcta en inglés antes de que se acaben los 10 segundos.</p>
+    <button type="button" id="startBtn" class="btn">Empezar</button>
+  </div>
+
+  
+  <div id="quiz" class="card hidden">
+    <div class="top">
+      <span class="badge" id="count">1 / 10</span>
+      <span class="timer-num" id="timer">10s</span>
+    </div>
+    <div class="bar-bg"><div id="bar"></div></div>
+
+    <h2 id="question"></h2>
+
+    <div class="options">
+      <button type="button" class="opt"></button>
+      <button type="button" class="opt"></button>
+      <button type="button" class="opt"></button>
+      <button type="button" class="opt"></button>
+    </div>
+
+    <div id="msg"></div>
+    <button type="button" id="nextBtn" class="btn hidden">Siguiente</button>
+  </div>
+
+
+  <div id="end" class="card hidden" style="text-align: center;">
+    <h1>¡Terminaste!</h1>
+    <div class="result-num" id="result"></div>
+    <button type="button" id="restartBtn" class="btn">Jugar otra vez</button>
+  </div>
+
+
+
+
+
+
+
+</body>
+</html>
