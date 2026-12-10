@@ -1,5 +1,5 @@
 
-    /* Colores: Off-white (#FAF9F6), Sage (#7D9B76) y Tomato Red (#FF6347), sin degradados */
+
     * {
       box-sizing: border-box;
       margin: 0;
@@ -17,8 +17,6 @@
       padding: 20px;
     }
 
-    /* Video de fondo */
-   
 
 #video-fondo {
   position: fixed;
@@ -30,7 +28,6 @@
   z-index: -1;
 }
 
-    /* Efecto Liquid Glass (transparente + blur + saturación + exposición) */
     .card {
       width: 100%;
       max-width: 480px;
